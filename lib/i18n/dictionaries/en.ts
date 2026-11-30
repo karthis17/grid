@@ -85,6 +85,8 @@ export const en: Dictionary = {
   footer: {
     copyright: "Copyright",
     allRightsReserved: "- Luciddream",
+    privacyPolicy: "Privacy Policy",
+    cookiePolicy: "Cookie Policy",
   },
   faq: {
     label: faqLabelsByLocale.en,

@@ -84,6 +84,8 @@ export const ja: Dictionary = {
   footer: {
     copyright: "無断転載を禁じます",
     allRightsReserved: "- Luciddream",
+    privacyPolicy: "プライバシーポリシー",
+    cookiePolicy: "クッキーポリシー",
   },
   faq: {
     label: faqLabelsByLocale.ja,

@@ -71,10 +71,27 @@ export default function Footer() {
             ))}
           </div>
 
-          {/* Copyright */}
-          <p className="text-xs sm:text-sm text-gray-400 text-center">
-            &copy; {t.footer.copyright} {new Date().getFullYear()} {t.footer.allRightsReserved}
-          </p>
+          {/* Legal Links & Copyright */}
+          <div className="flex flex-col items-center gap-2 md:items-end text-xs sm:text-sm text-gray-400">
+            <div className="flex items-center gap-4">
+              <Link
+                href="/privacy-policy"
+                className="transition-colors hover:text-white"
+              >
+                {t.footer.privacyPolicy}
+              </Link>
+              <span className="text-white/20">•</span>
+              <Link
+                href="/cookie-policy"
+                className="transition-colors hover:text-white"
+              >
+                {t.footer.cookiePolicy}
+              </Link>
+            </div>
+            <p className="text-[11px] sm:text-xs text-gray-500 text-center md:text-right">
+              &copy; {t.footer.copyright} {new Date().getFullYear()} {t.footer.allRightsReserved}
+            </p>
+          </div>
         </div>
       </div>
     </footer>

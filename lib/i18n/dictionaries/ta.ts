@@ -84,6 +84,8 @@ export const ta: Dictionary = {
   footer: {
     copyright: "பதிப்புரிமை",
     allRightsReserved: "- Luciddream",
+    privacyPolicy: "தனியுரிமைக் கொள்கை",
+    cookiePolicy: "குக்கீ கொள்கை",
   },
   faq: {
     label: faqLabelsByLocale.ta,

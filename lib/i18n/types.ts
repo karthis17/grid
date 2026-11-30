@@ -61,6 +61,8 @@ export interface Dictionary {
   footer: {
     copyright: string;
     allRightsReserved: string;
+    privacyPolicy: string;
+    cookiePolicy: string;
   };
   faq: {
     label: string;
