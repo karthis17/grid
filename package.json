@@ -6,6 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "build:export": "cross-env OUTPUT_EXPORT=true next build && node scripts/inject-csp-hashes.mjs",
+    "deploy": "node scripts/deploy.mjs",
     "start": "next start",
     "lint": "eslint"
   },
