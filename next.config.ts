@@ -17,6 +17,7 @@ const nextConfig = (phase: string): NextConfig => {
       minimumCacheTTL: 60 * 60 * 24 * 365, // 1 year
     },
     turbopack: {
+      root: path.resolve(__dirname),
       resolveAlias: {
         "next/dist/build/polyfills/polyfill-module": "./lib/empty-polyfill.js",
       },

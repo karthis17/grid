@@ -101,12 +101,12 @@ export default function CookiePolicyPage() {
                 <strong>Lucid Dream Studio Private Limited</strong> (&ldquo;Lucid Dream
                 Studio&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo; or &ldquo;our&rdquo;)
                 uses cookies and similar technologies on our website,{" "}
-                <a
-                  href="https://www.luciddream.co.in"
+                <Link
+                  href="/"
                   className="underline underline-offset-4 hover:text-black"
                 >
-                  www.luciddream.co.in
-                </a>
+                  luciddream.co.in
+                </Link>
                 .
               </p>
               <p className="mt-4 text-sm sm:text-base leading-relaxed text-black/70">
@@ -291,27 +291,16 @@ export default function CookiePolicyPage() {
                       Advertising Opt-Outs
                     </h3>
                     <p className="text-sm text-black/70 leading-relaxed">
-                      You can opt out of personalized marketing directly through Meta&apos;s
-                      ad preferences, Google&apos;s ad settings, or industry privacy
-                      initiatives including{" "}
+                      You can opt out of personalized marketing directly through your
+                      browser settings, your Meta or Google ad preferences, or by
+                      emailing us at{" "}
                       <a
-                        href="https://optout.aboutads.info"
-                        target="_blank"
-                        rel="noopener noreferrer"
+                        href="mailto:ar@luciddream.co.in?subject=Opt-Out%20%2F%20Unsubscribe%20Request"
                         className="underline text-black font-medium"
                       >
-                        aboutads.info/choices
+                        ar@luciddream.co.in
                       </a>{" "}
-                      and{" "}
-                      <a
-                        href="https://www.youronlinechoices.com"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="underline text-black font-medium"
-                      >
-                        youronlinechoices.com
-                      </a>
-                      .
+                      to unsubscribe or opt out.
                     </p>
                   </div>
                 </div>

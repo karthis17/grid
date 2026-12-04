@@ -67,12 +67,12 @@ export default function PrivacyPolicyPage() {
               <ul className="mt-4 space-y-2 text-base text-black/70 pl-5 list-disc marker:text-black/40">
                 <li>
                   visit our website at{" "}
-                  <a
-                    href="https://www.luciddream.co.in"
+                  <Link
+                    href="/"
                     className="underline underline-offset-4 hover:text-black"
                   >
-                    www.luciddream.co.in
-                  </a>{" "}
+                    luciddream.co.in
+                  </Link>{" "}
                   or any page that links to this policy;
                 </li>
                 <li>send us an enquiry, request a quote or commission a project;</li>
@@ -293,7 +293,14 @@ export default function PrivacyPolicyPage() {
                     <strong>Market our services:</strong> send occasional
                     newsletters, showreels or studio news, only where you have agreed
                     to receive them or where we already have a business relationship
-                    with you. You can unsubscribe at any time.
+                    with you. You can{" "}
+                    <a
+                      href="mailto:ar@luciddream.co.in?subject=Unsubscribe%20Request"
+                      className="underline font-medium text-black"
+                    >
+                      email us at ar@luciddream.co.in
+                    </a>{" "}
+                    to unsubscribe at any time.
                   </li>
                   <li>
                     <strong>Improve our website:</strong> understand which pages and
@@ -639,8 +646,14 @@ export default function PrivacyPolicyPage() {
                     within 30 days, and in any case within the time the law allows.
                   </p>
                   <p className="mt-2 text-xs text-black/60">
-                    To stop marketing emails, click &ldquo;unsubscribe&rdquo; in any email
-                    or write to us.
+                    To stop marketing emails or opt out,{" "}
+                    <a
+                      href="mailto:ar@luciddream.co.in?subject=Unsubscribe%20Request"
+                      className="underline font-medium text-black"
+                    >
+                      email us at ar@luciddream.co.in
+                    </a>
+                    .
                   </p>
                 </div>
               </div>
