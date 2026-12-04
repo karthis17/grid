@@ -8,37 +8,37 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     {
-      url: siteUrl,
+      url: `${siteUrl}/`,
       lastModified,
       changeFrequency: "weekly",
       priority: 1.0,
     },
     {
-      url: `${siteUrl}/work`,
+      url: `${siteUrl}/work/`,
       lastModified,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
-      url: `${siteUrl}/lab`,
+      url: `${siteUrl}/lab/`,
       lastModified,
       changeFrequency: "weekly",
       priority: 0.85,
     },
     {
-      url: `${siteUrl}/about`,
+      url: `${siteUrl}/about/`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/privacy-policy`,
+      url: `${siteUrl}/privacy-policy/`,
       lastModified,
       changeFrequency: "yearly",
       priority: 0.4,
     },
     {
-      url: `${siteUrl}/cookie-policy`,
+      url: `${siteUrl}/cookie-policy/`,
       lastModified,
       changeFrequency: "yearly",
       priority: 0.4,
