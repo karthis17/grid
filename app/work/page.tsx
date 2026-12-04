@@ -6,9 +6,9 @@ const siteUrl = "https://luciddream.co.in";
 const worksOgImage = `${siteUrl}/gallery/01_MOAD_Tahr_01.webp`;
 
 export const metadata: Metadata = {
-  title: "Works",
+  title: "Architectural CGI Stills, Films & Works",
   description:
-    "Explore selected architectural CGI stills, animations, real-time renderings, and spatial visual experiences crafted for architects and developers across India and worldwide.",
+    "Explore selected architectural CGI stills, 3D animations, and real-time visualizations crafted for architects and developers worldwide.",
   keywords: [
     "architecture visualization portfolio",
     "CGI architecture gallery",
@@ -19,13 +19,13 @@ export const metadata: Metadata = {
     "real-time CG buildings",
   ],
   alternates: {
-    canonical: `${siteUrl}/work`,
+    canonical: `${siteUrl}/work/`,
   },
   openGraph: {
     type: "website",
-    url: `${siteUrl}/work`,
+    url: `${siteUrl}/work/`,
     siteName: "Lucid Dream",
-    title: "Works | Lucid Dream — Architecture Visualization Studio",
+    title: "Architectural CGI Stills, Films & Works | Lucid Dream",
     description:
       "Explore selected architectural CGI stills, animations, real-time renderings, and design visualizations crafted by Lucid Dream Studio.",
     images: [
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Works | Lucid Dream — Architecture Visualization Studio",
+    title: "Architectural CGI Stills, Films & Works | Lucid Dream",
     description:
       "Explore architectural CGI stills, animations, real-time renderings, and design visualizations crafted by Lucid Dream Studio.",
     images: [worksOgImage],
@@ -52,33 +52,33 @@ const worksJsonLd = {
   "@graph": [
     {
       "@type": "CollectionPage",
-      "@id": `${siteUrl}/work#webpage`,
-      url: `${siteUrl}/work`,
+      "@id": `${siteUrl}/work/#webpage`,
+      url: `${siteUrl}/work/`,
       name: "Works | Lucid Dream Architecture Visualization Portfolio",
       description:
         "Selected architectural visualization portfolio items and case studies.",
       isPartOf: {
         "@type": "WebSite",
-        "@id": `${siteUrl}#website`,
+        "@id": `${siteUrl}/#website`,
         name: "Lucid Dream",
-        url: siteUrl,
+        url: `${siteUrl}/`,
       },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": `${siteUrl}/work#breadcrumb`,
+      "@id": `${siteUrl}/work/#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: siteUrl,
+          item: `${siteUrl}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Works",
-          item: `${siteUrl}/work`,
+          item: `${siteUrl}/work/`,
         },
       ],
     },
@@ -94,6 +94,9 @@ export default function Works() {
           __html: JSON.stringify(worksJsonLd),
         }}
       />
+      <h1 className="sr-only">
+        Selected Architectural Visualization Works — Lucid Dream Studio
+      </h1>
       <GalleryGrid rows={galleryRows} priority />
     </div>
   );

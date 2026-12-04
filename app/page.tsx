@@ -12,10 +12,10 @@ const ogImage = `${siteUrl}${galleryItems[0].src}`;
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    absolute: "Lucid Dream — Architecture Visualization Studio",
+    absolute: "Lucid Dream — 3D Architectural Visualization & CGI Studio",
   },
   description:
-    "Lucid Dream is a Chennai-based architecture visualization studio crafting CGI stills, films, real-time rendering, and brand storytelling for architects and design firms across India since 2012.",
+    "Chennai-based architectural visualization studio crafting photorealistic CGI stills, 3D animations, and real-time experiences for architects & developers.",
   keywords: [
     "architecture visualization",
     "3D rendering studio",
@@ -36,9 +36,9 @@ export const metadata: Metadata = {
 
   openGraph: {
     type: "website",
-    url: siteUrl,
+    url: `${siteUrl}/`,
     siteName: "Lucid Dream",
-    title: "Lucid Dream — Architecture Visualization Studio",
+    title: "Lucid Dream — 3D Architectural Visualization & CGI Studio",
     description:
       "A creative studio crafting compelling architectural visuals — CGI stills, animation, real-time rendering, and brand identity for architects since 2012.",
     images: [
@@ -54,14 +54,14 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Lucid Dream — Architecture Visualization Studio",
+    title: "Lucid Dream — 3D Architectural Visualization & CGI Studio",
     description:
       "Architecture visualization, CGI, and animation studio working with architects across India since 2012.",
     images: [ogImage],
   },
 
   alternates: {
-    canonical: siteUrl,
+    canonical: `${siteUrl}/`,
   },
 
   robots: {
@@ -80,8 +80,9 @@ export const metadata: Metadata = {
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
+  "@id": `${siteUrl}/#website`,
   name: "Lucid Dream",
-  url: siteUrl,
+  url: `${siteUrl}/`,
   description:
     "Architecture visualization, CGI stills, films, and real-time studio for architects across India.",
   publisher: {

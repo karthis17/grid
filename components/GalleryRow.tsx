@@ -26,6 +26,11 @@ function getRatio(item: GalleryItem | VideoItem): number {
   return 1.5;
 }
 
+function stripHtml(text?: string): string {
+  if (!text) return "";
+  return text.replace(/<br\s*\/?>/gi, " — ").replace(/<[^>]+>/g, "").trim();
+}
+
 type VimeoPlayer = {
   destroy(): Promise<void>;
   getPaused(): Promise<boolean>;
@@ -285,7 +290,7 @@ const Cell = memo(function Cell({
             {/* Crisp WebP poster remains visible while iframe loads, then smoothly fades out */}
             <Image
               src={item.poster || "/gallery/vimeo_1234951199.webp"}
-              alt={item.title ?? "Vimeo video preview"}
+              alt={stripHtml(item.title) || "Vimeo video preview"}
               width={item.width ?? 1920}
               height={item.height ?? 1080}
               priority={priority}
@@ -303,7 +308,7 @@ const Cell = memo(function Cell({
               <iframe
                 ref={iframeRef}
                 src={formattedVimeoUrl}
-                title={item.title || "Vimeo video"}
+                title={stripHtml(item.title) || "Vimeo video"}
                 allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
                 referrerPolicy="strict-origin-when-cross-origin"
                 className="absolute inset-0 h-full w-full border-0"
@@ -328,7 +333,7 @@ const Cell = memo(function Cell({
         ) : (
           <Image
             src={item.src ?? ""}
-            alt={item.title ?? ""}
+            alt={stripHtml(item.title)}
             width={item.width ?? 1200}
             height={item.height ?? 800}
             priority={priority}

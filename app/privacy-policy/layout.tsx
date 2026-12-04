@@ -14,11 +14,11 @@ export const metadata: Metadata = {
     "Lucid Dream Studio",
   ],
   alternates: {
-    canonical: `${siteUrl}/privacy-policy`,
+    canonical: `${siteUrl}/privacy-policy/`,
   },
   openGraph: {
     type: "website",
-    url: `${siteUrl}/privacy-policy`,
+    url: `${siteUrl}/privacy-policy/`,
     siteName: "Lucid Dream",
     title: "Privacy Policy | Lucid Dream Studio",
     description:
@@ -38,33 +38,33 @@ const privacyJsonLd = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": `${siteUrl}/privacy-policy#webpage`,
-      url: `${siteUrl}/privacy-policy`,
+      "@id": `${siteUrl}/privacy-policy/#webpage`,
+      url: `${siteUrl}/privacy-policy/`,
       name: "Privacy Policy | Lucid Dream Studio",
       description:
         "Privacy Policy for Lucid Dream Studio Private Limited explaining data collection, client confidentiality, and user rights.",
       isPartOf: {
         "@type": "WebSite",
-        "@id": `${siteUrl}#website`,
+        "@id": `${siteUrl}/#website`,
         name: "Lucid Dream",
-        url: siteUrl,
+        url: `${siteUrl}/`,
       },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": `${siteUrl}/privacy-policy#breadcrumb`,
+      "@id": `${siteUrl}/privacy-policy/#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: siteUrl,
+          item: `${siteUrl}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Privacy Policy",
-          item: `${siteUrl}/privacy-policy`,
+          item: `${siteUrl}/privacy-policy/`,
         },
       ],
     },

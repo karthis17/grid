@@ -10,7 +10,7 @@ export default function HomeIntro() {
     <div className="mx-auto bg-[#f7f7f4] text-black px-4 sm:px-6 md:px-10 py-14 sm:py-18 lg:py-24">
       <div className="max-w-5xl mx-auto flex flex-col items-center gap-6 text-center">
         <div>
-          <h2
+          <h1
             className={`font-normal ${
               locale === "ta"
                 ? "text-2xl sm:text-3xl md:text-3.5xl leading-snug"
@@ -21,7 +21,7 @@ export default function HomeIntro() {
           >
             {t.home.brandPrefix}
             <span className="font-bold">{t.home.brandSuffix}</span>
-          </h2>
+          </h1>
           <p
             className={`mt-6 text-gray-700 max-w-3xl mx-auto text-base sm:text-lg leading-relaxed ${
               locale === "ta"

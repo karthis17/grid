@@ -6,9 +6,9 @@ const siteUrl = "https://luciddream.co.in";
 const labOgImage = `${siteUrl}/lab-image/Lab_01.webp`;
 
 export const metadata: Metadata = {
-  title: "Lab",
+  title: "Lab — Real-Time 3D & Experimental CGI",
   description:
-    "Experimental visuals, research, real-time animation, and creative CGI studies by Lucid Dream Lab.",
+    "Experimental architectural visuals, Unreal Engine real-time tests, and creative 3D animation studies by Lucid Dream Lab.",
   keywords: [
     "creative lab",
     "architecture experiments",
@@ -18,13 +18,13 @@ export const metadata: Metadata = {
     "3D animation studies",
   ],
   alternates: {
-    canonical: `${siteUrl}/lab`,
+    canonical: `${siteUrl}/lab/`,
   },
   openGraph: {
     type: "website",
-    url: `${siteUrl}/lab`,
+    url: `${siteUrl}/lab/`,
     siteName: "Lucid Dream",
-    title: "Lab | Lucid Dream — Architecture Visualization Studio",
+    title: "Lab — Real-Time 3D & Experimental CGI | Lucid Dream",
     description:
       "Experimental visuals, research, real-time animation, and creative CGI studies by Lucid Dream Lab.",
     images: [
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lab | Lucid Dream — Architecture Visualization Studio",
+    title: "Lab — Real-Time 3D & Experimental CGI | Lucid Dream",
     description:
       "Experimental visuals, research, real-time animation, and creative CGI studies by Lucid Dream Lab.",
     images: [labOgImage],
@@ -51,33 +51,33 @@ const labJsonLd = {
   "@graph": [
     {
       "@type": "CollectionPage",
-      "@id": `${siteUrl}/lab#webpage`,
-      url: `${siteUrl}/lab`,
+      "@id": `${siteUrl}/lab/#webpage`,
+      url: `${siteUrl}/lab/`,
       name: "Lab | Lucid Dream Creative Studies",
       description:
         "Experimental visuals, research, real-time animation, and creative CGI studies.",
       isPartOf: {
         "@type": "WebSite",
-        "@id": `${siteUrl}#website`,
+        "@id": `${siteUrl}/#website`,
         name: "Lucid Dream",
-        url: siteUrl,
+        url: `${siteUrl}/`,
       },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": `${siteUrl}/lab#breadcrumb`,
+      "@id": `${siteUrl}/lab/#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: siteUrl,
+          item: `${siteUrl}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Lab",
-          item: `${siteUrl}/lab`,
+          item: `${siteUrl}/lab/`,
         },
       ],
     },
@@ -93,6 +93,9 @@ export default function LabPage() {
           __html: JSON.stringify(labJsonLd),
         }}
       />
+      <h1 className="sr-only">
+        Lucid Dream Lab — Experimental CGI & Real-Time Architectural Studies
+      </h1>
       <GalleryGrid rows={labRows} priority />
     </div>
   );

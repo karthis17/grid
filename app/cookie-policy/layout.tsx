@@ -14,11 +14,11 @@ export const metadata: Metadata = {
     "privacy and cookies",
   ],
   alternates: {
-    canonical: `${siteUrl}/cookie-policy`,
+    canonical: `${siteUrl}/cookie-policy/`,
   },
   openGraph: {
     type: "website",
-    url: `${siteUrl}/cookie-policy`,
+    url: `${siteUrl}/cookie-policy/`,
     siteName: "Lucid Dream",
     title: "Cookie Policy | Lucid Dream Studio",
     description:
@@ -38,33 +38,33 @@ const cookieJsonLd = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": `${siteUrl}/cookie-policy#webpage`,
-      url: `${siteUrl}/cookie-policy`,
+      "@id": `${siteUrl}/cookie-policy/#webpage`,
+      url: `${siteUrl}/cookie-policy/`,
       name: "Cookie Policy | Lucid Dream Studio",
       description:
         "Cookie Policy for Lucid Dream Studio Private Limited explaining first-party, third-party, analytics, and functional cookies.",
       isPartOf: {
         "@type": "WebSite",
-        "@id": `${siteUrl}#website`,
+        "@id": `${siteUrl}/#website`,
         name: "Lucid Dream",
-        url: siteUrl,
+        url: `${siteUrl}/`,
       },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": `${siteUrl}/cookie-policy#breadcrumb`,
+      "@id": `${siteUrl}/cookie-policy/#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: siteUrl,
+          item: `${siteUrl}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Cookie Policy",
-          item: `${siteUrl}/cookie-policy`,
+          item: `${siteUrl}/cookie-policy/`,
         },
       ],
     },

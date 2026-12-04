@@ -41,11 +41,11 @@ const defaultOgImage = `${siteUrl}/gallery/01_MOAD_Tahr_01.webp`;
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Lucid Dream — Architecture Visualization Studio",
+    default: "Lucid Dream — 3D Architectural Visualization & CGI Studio",
     template: "%s | Lucid Dream",
   },
   description:
-    "Lucid Dream is a premier architecture visualization studio crafting CGI stills, films, real-time rendering, and brand storytelling for architects across India since 2012.",
+    "Chennai-based architectural visualization studio crafting photorealistic CGI stills, 3D animations, and real-time experiences for architects & developers.",
   keywords: [
     "architecture visualization",
     "3D architectural rendering",
@@ -64,14 +64,14 @@ export const metadata: Metadata = {
   applicationName: "Lucid Dream",
   category: "Architecture & Design",
   alternates: {
-    canonical: siteUrl,
+    canonical: `${siteUrl}/`,
   },
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: siteUrl,
+    url: `${siteUrl}/`,
     siteName: "Lucid Dream",
-    title: "Lucid Dream — Architecture Visualization Studio",
+    title: "Lucid Dream — 3D Architectural Visualization & CGI Studio",
     description:
       "A creative studio crafting compelling architectural visuals — CGI stills, animation, real-time rendering, and brand identity for architects since 2012.",
     images: [
@@ -85,7 +85,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lucid Dream — Architecture Visualization Studio",
+    title: "Lucid Dream — 3D Architectural Visualization & CGI Studio",
     description:
       "Architecture visualization, CGI, and animation studio working with architects across India since 2012.",
     images: [defaultOgImage],
@@ -102,8 +102,13 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/favicon.ico",
+    icon: [
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-96.png", sizes: "96x96", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
+  manifest: "/manifest.webmanifest",
 };
 
 const organizationSchema = {
@@ -111,11 +116,11 @@ const organizationSchema = {
   "@type": "ProfessionalService",
   name: "Lucid Dream",
   alternateName: "Lucid Dream Studio",
-  url: siteUrl,
+  url: `${siteUrl}/`,
   logo: `${siteUrl}/LogoWhite.png`,
   image: defaultOgImage,
   description:
-    "Lucid Dream is a premier architecture visualization studio crafting CGI stills, films, real-time rendering, and brand storytelling for architects across India since 2012.",
+    "Chennai-based architectural visualization studio crafting photorealistic CGI stills, 3D animations, and real-time experiences for architects & developers.",
   foundingDate: "2012",
   founder: {
     "@type": "Person",
@@ -131,7 +136,7 @@ const organizationSchema = {
   email: "info@luciddream.co.in",
   sameAs: [
     "https://www.instagram.com/luciddream_studio",
-    "https://www.behance.net/Luciddream_ar",
+    "https://www.behance.net/Luciddream_ar",  
     "https://vimeo.com/user5118274",
     "https://linkedin.com/company/luciddream",
   ],

@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { faqEn, generateFaqJsonLd } from "@/lib/faqData";
 
 const siteUrl = "https://luciddream.co.in";
 const aboutOgImage = `${siteUrl}/gallery/04_Perkins&Eastman_Genet_City_01.webp`;
 
 export const metadata: Metadata = {
-  title: "About",
+  title: "About Our Architectural Visualization Studio",
   description:
-    "Learn about Lucid Dream, a multidisciplinary architecture visualization studio founded in 2012 by architect Arun Babu. Crafting CGI stills, architectural films, real-time rendering, and immersive spatial narratives.",
+    "About Lucid Dream Studio, founded in 2012 by architect Arun Babu. Photorealistic CGI stills, architectural films, and real-time visualization.",
   keywords: [
     "About Lucid Dream",
     "Arun Babu architect",
@@ -17,13 +18,13 @@ export const metadata: Metadata = {
     "3D animation studio Pune",
   ],
   alternates: {
-    canonical: `${siteUrl}/about`,
+    canonical: `${siteUrl}/about/`,
   },
   openGraph: {
     type: "website",
-    url: `${siteUrl}/about`,
+    url: `${siteUrl}/about/`,
     siteName: "Lucid Dream",
-    title: "About | Lucid Dream — Architecture Visualization Studio",
+    title: "About Our Architectural Visualization Studio | Lucid Dream",
     description:
       "A multidisciplinary creative studio building compelling narratives, believable spaces, and memorable architectural visual experiences since 2012.",
     images: [
@@ -38,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "About | Lucid Dream — Architecture Visualization Studio",
+    title: "About Our Architectural Visualization Studio | Lucid Dream",
     description:
       "A multidisciplinary creative studio building compelling narratives, believable spaces, and memorable architectural visual experiences since 2012.",
     images: [aboutOgImage],
@@ -50,21 +51,21 @@ const aboutJsonLd = {
   "@graph": [
     {
       "@type": "AboutPage",
-      "@id": `${siteUrl}/about#webpage`,
-      url: `${siteUrl}/about`,
+      "@id": `${siteUrl}/about/#webpage`,
+      url: `${siteUrl}/about/`,
       name: "About Lucid Dream",
       description:
         "Multidisciplinary architecture visualization studio founded in 2012 by Arun Babu.",
       isPartOf: {
         "@type": "WebSite",
-        "@id": `${siteUrl}#website`,
+        "@id": `${siteUrl}/#website`,
         name: "Lucid Dream",
-        url: siteUrl,
+        url: `${siteUrl}/`,
       },
       mainEntity: {
         "@type": "ProfessionalService",
         name: "Lucid Dream",
-        url: siteUrl,
+        url: `${siteUrl}/`,
         founder: {
           "@type": "Person",
           name: "Arun Babu",
@@ -74,24 +75,26 @@ const aboutJsonLd = {
     },
     {
       "@type": "BreadcrumbList",
-      "@id": `${siteUrl}/about#breadcrumb`,
+      "@id": `${siteUrl}/about/#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: siteUrl,
+          item: `${siteUrl}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "About",
-          item: `${siteUrl}/about`,
+          item: `${siteUrl}/about/`,
         },
       ],
     },
   ],
 };
+
+const faqJsonLd = generateFaqJsonLd(faqEn);
 
 export default function AboutLayout({
   children,
@@ -104,6 +107,12 @@ export default function AboutLayout({
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(aboutJsonLd),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqJsonLd),
         }}
       />
       {children}
