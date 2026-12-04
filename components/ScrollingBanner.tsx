@@ -481,19 +481,6 @@ export default function ScrollVideo({
             >
               {t.banner.scroll}
             </span>
-
-            <style>{`
-              @keyframes scrollHintWheel {
-                0% { transform: translateY(0); opacity: 1; }
-                60% { transform: translateY(14px); opacity: 0; }
-                61% { transform: translateY(0); opacity: 0; }
-                100% { transform: translateY(0); opacity: 1; }
-              }
-
-              @media (prefers-reduced-motion: reduce) {
-                .scroll-hint { animation: none !important; }
-              }
-            `}</style>
           </div>
         )}
       </div>

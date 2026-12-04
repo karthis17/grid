@@ -2,7 +2,17 @@
 # Prevent Directory Browsing & Default Index
 # ----------------------------------------
 Options -Indexes
-DirectoryIndex index.html index.php
+DirectoryIndex index.html
+
+# ----------------------------------------
+# Custom Error Pages
+# Prevents BigRock/host default 403/500 pages from injecting external scripts
+# ----------------------------------------
+ErrorDocument 400 /404.html
+ErrorDocument 401 /404.html
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+ErrorDocument 500 /404.html
 
 # ----------------------------------------
 # MIME types
@@ -32,7 +42,14 @@ DirectoryIndex index.html index.php
   ExpiresByType text/css "access plus 1 year"
 </IfModule>
 
+<IfModule mod_setenvif.c>
+  SetEnvIf X-Forwarded-Proto "^https$" HTTPS=on
+</IfModule>
+
 <IfModule mod_headers.c>
+  # Enforce HSTS on all HTTPS responses (max-age 1 year)
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
+
   # Next.js hashed assets and static media: safe to cache
   <FilesMatch "\.(js|css|woff2?|ttf|otf|jpe?g|png|webp|avif|svg|ico|mp4)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
@@ -41,6 +58,11 @@ DirectoryIndex index.html index.php
   # HTML files must never be cached as immutable so updates show immediately
   <FilesMatch "\.html$">
     Header set Cache-Control "public, max-age=0, must-revalidate"
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+    Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+    Header set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://player.vimeo.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://www.googletagmanager.com https://www.google-analytics.com https://*.vimeocdn.com https://www.google.com https://www.google.co.in https://*.doubleclick.net; font-src 'self' data:; media-src 'self' blob: https://player.vimeo.com https://*.vimeocdn.com; frame-src 'self' https://player.vimeo.com https://www.googletagmanager.com https://td.doubleclick.net; connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.doubleclick.net https://www.google.com https://www.googleadservices.com https://player.vimeo.com https://vimeo.com; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'; upgrade-insecure-requests"
   </FilesMatch>
 </IfModule>
 
@@ -50,6 +72,19 @@ DirectoryIndex index.html index.php
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+
+  # Force HTTPS and canonical non-www domain (allow Let's Encrypt ACME HTTP-01 checks)
+  RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+  RewriteRule ^ https://luciddream.co.in%{REQUEST_URI} [R=301,L]
+
+  RewriteCond %{HTTP_HOST} ^www\.luciddream\.co\.in$ [NC]
+  RewriteRule ^ https://luciddream.co.in%{REQUEST_URI} [R=301,L]
+
+  # Return 404 (not 403) for source maps and hidden dot-paths so host 403 error pages are never triggered
+  RewriteRule \.map$ - [R=404,L]
+  RewriteRule (^|/)\.(git|env|DS_Store) - [R=404,L]
 
   # Serve existing files directly
   RewriteCond %{REQUEST_FILENAME} -f
@@ -62,9 +97,6 @@ DirectoryIndex index.html index.php
 
   # Never route Next.js internal assets through index.html
   RewriteRule ^_next/ - [L]
-
-  # Block direct access to source maps in production
-  RewriteRule \.map$ - [F,L]
 
   # Client-side routes / fallback to root index.html
   RewriteRule . /index.html [L]

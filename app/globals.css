@@ -268,5 +268,9 @@ body {
     animation: none !important;
     transform: none !important;
   }
+
+  .scroll-hint {
+    animation: none !important;
+  }
 }
 
