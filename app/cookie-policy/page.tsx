@@ -4,17 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 
-const navSections = [
-  { id: "section-1", label: "What are Cookies", number: "01" },
-  { id: "section-2", label: "Why We Use Them", number: "02" },
-  { id: "section-3", label: "Types of Cookies", number: "03" },
-  { id: "section-4", label: "How to Control Cookies", number: "04" },
-  { id: "section-5", label: "Tracking Pixels", number: "05" },
-  { id: "section-6", label: "Targeted Advertising", number: "06" },
-  { id: "section-7", label: "Policy Changes", number: "07" },
-  { id: "section-8", label: "Contact Us", number: "08" },
-];
-
 const cookieTypes = [
   {
     type: "Essential",
@@ -94,12 +83,11 @@ export default function CookiePolicyPage() {
             
              <div className="sticky top-28 self-start space-y-8">
               <div>
-                <h1
-                  className={`max-w-4xl font-medium 
-                        text-4xl sm:text-6xl md:text-7xl lg:text-8xl leading-[0.95] tracking-[-0.05em]`}
+                <h2
+                  className="max-w-4xl font-medium text-4xl sm:text-6xl md:text-7xl lg:text-8xl leading-[0.95] tracking-[-0.05em]"
                 >
-                  Overveiw
-                </h1> 
+                  Overview
+                </h2>
               </div>
             </div>
           </div>

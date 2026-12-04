@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
+import { trackEvent } from "@/lib/analytics";
 
 const socialLinks = [
   {
@@ -33,6 +34,12 @@ export default function Footer() {
         <div className="mx-auto max-w-7xl py-10 sm:py-12 md:py-16">
           <a
             href="mailto:info@luciddream.co.in"
+            onClick={() =>
+              trackEvent("email_click", {
+                email_address: "info@luciddream.co.in",
+                link_location: "footer",
+              })
+            }
             className="block text-center text-2xl sm:text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight transition-opacity hover:opacity-80 break-words sm:break-normal"
           >
             info@luciddream.co.in

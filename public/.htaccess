@@ -79,7 +79,7 @@ ErrorDocument 500 /404.html
   RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
   RewriteRule ^ https://luciddream.co.in%{REQUEST_URI} [R=301,L]
 
-  RewriteCond %{HTTP_HOST} ^www\.luciddream\.co\.in$ [NC]
+  RewriteCond %{HTTP_HOST} ^(?:www|mail)\.luciddream\.co\.in$ [NC]
   RewriteRule ^ https://luciddream.co.in%{REQUEST_URI} [R=301,L]
 
   # Return 404 (not 403) for source maps and hidden dot-paths so host 403 error pages are never triggered
@@ -98,6 +98,6 @@ ErrorDocument 500 /404.html
   # Never route Next.js internal assets through index.html
   RewriteRule ^_next/ - [L]
 
-  # Client-side routes / fallback to root index.html
-  RewriteRule . /index.html [L]
+  # Return proper 404 for unknown routes instead of soft-200 index.html
+  RewriteRule . - [R=404,L]
 </IfModule>

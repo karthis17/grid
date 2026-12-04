@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import GalleryGrid from "@/components/GalleryGrid";
-import { labItems, labRows } from "@/lib/labItem";
+import { labRows } from "@/lib/labItem";
 
 const siteUrl = "https://luciddream.co.in";
 const labOgImage = `${siteUrl}/lab-image/Lab_01.webp`;

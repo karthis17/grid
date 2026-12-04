@@ -4,24 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 
-const navSections = [
-  { id: "summary", label: "Summary", number: "00" },
-  { id: "section-1", label: "Information We Collect", number: "01" },
-  { id: "section-2", label: "How We Use Information", number: "02" },
-  { id: "section-3", label: "Legal Basis", number: "03" },
-  { id: "section-4", label: "Project Confidentiality", number: "04" },
-  { id: "section-5", label: "Sharing Information", number: "05" },
-  { id: "section-6", label: "Cookies & Tracking", number: "06" },
-  { id: "section-7", label: "International Transfers", number: "07" },
-  { id: "section-8", label: "Data Retention", number: "08" },
-  { id: "section-9", label: "Data Security", number: "09" },
-  { id: "section-10", label: "Children's Data", number: "10" },
-  { id: "section-11", label: "Your Rights", number: "11" },
-  { id: "section-12", label: "Do-Not-Track", number: "12" },
-  { id: "section-13", label: "Policy Changes", number: "13" },
-  { id: "section-14", label: "Grievance Officer", number: "14" },
-];
-
 export default function PrivacyPolicyPage() {
   const { locale } = useLanguage();
 
@@ -63,12 +45,11 @@ export default function PrivacyPolicyPage() {
           <div className="lg:col-span-4">
             <div className="sticky top-28 self-start space-y-8">
               <div>
-                <h1
-                  className={`max-w-4xl font-medium 
-                        text-4xl sm:text-6xl md:text-7xl lg:text-8xl leading-[0.95] tracking-[-0.05em]`}
+                <h2
+                  className="max-w-4xl font-medium text-4xl sm:text-6xl md:text-7xl lg:text-8xl leading-[0.95] tracking-[-0.05em]"
                 >
-                  Overveiw
-                </h1> 
+                  Overview
+                </h2>
               </div>
             </div>
           </div>

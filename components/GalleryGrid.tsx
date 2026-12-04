@@ -5,7 +5,7 @@ import {
   type GalleryItem,
   type VideoItem,
 } from "@/lib/GalleryItems";
-import GalleryRow, { RowEntry, RowVariant } from "./GalleryRow";
+import GalleryRow, { RowVariant } from "./GalleryRow";
 
 type GalleryGridProps = {
   rows: { rowType: string; items: (GalleryItem | VideoItem)[] }[];
