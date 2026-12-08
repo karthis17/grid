@@ -86,6 +86,9 @@ ErrorDocument 500 /404.html
   RewriteRule \.map$ - [R=404,L]
   RewriteRule (^|/)\.(git|env|DS_Store) - [R=404,L]
 
+  # Keep old Lab URLs offline during the temporary removal.
+  RewriteRule ^(?:lab(?:/|$|\.html$)|lab-image(?:/|$)) - [R=404,L]
+
   # Serve existing files directly
   RewriteCond %{REQUEST_FILENAME} -f
   RewriteRule ^ - [L]

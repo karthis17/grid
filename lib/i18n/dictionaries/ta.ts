@@ -6,7 +6,6 @@ export const ta: Dictionary = {
   nav: {
     home: "முகப்பு",
     work: "பணிகள்",
-    lab: "ஆய்வகம்",
     about: "எங்களைப் பற்றி",
     contact: "தொடர்பு",
     menu: "பட்டியல்",

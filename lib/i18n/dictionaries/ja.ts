@@ -6,7 +6,6 @@ export const ja: Dictionary = {
   nav: {
     home: "ホーム",
     work: "実績",
-    lab: "ラボ",
     about: "スタジオについて",
     contact: "お問い合わせ",
     menu: "メニュー",

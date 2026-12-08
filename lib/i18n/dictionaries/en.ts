@@ -6,7 +6,6 @@ export const en: Dictionary = {
   nav: {
     home: "Home",
     work: "Work",
-    lab: "Lab",
     about: "About",
     contact: "Contact",
     menu: "Open menu",

@@ -12,7 +12,6 @@ export interface Dictionary {
   nav: {
     home: string;
     work: string;
-    lab: string;
     about: string;
     contact: string;
     menu: string;

@@ -396,7 +396,7 @@ export default function AboutPage() {
       <section className="p-2 md:px-10 lg:px-16">
         <div className="image-reveal relative aspect-1920/822">
           <Image
-            src="/lab-image/Group_photo_web.webp"
+            src="/Group_photo_web.webp"
             alt="LucidDream studio"
             fill
             sizes="(max-width: 768px) 100vw, 90vw"

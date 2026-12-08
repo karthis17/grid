@@ -30,5 +30,5 @@
     ".next/dev/types/**/*.ts",
     "**/*.mts"
 , ".nonselected/GalleryViewer.tsx", ".nonselected/Grid1.tsx", "generate-overlay-colors.mts"  ],
-  "exclude": ["node_modules"]
+  "exclude": ["node_modules", ".nonselected/lab"]
 }

@@ -7,5 +7,4 @@
 ## Key Pages & Portfolio
 - [Home](https://luciddream.co.in/): Featured portfolio, client roster, and studio introduction
 - [Works](https://luciddream.co.in/work/): Selected architecture visualization portfolio items and case studies
-- [Lab](https://luciddream.co.in/lab/): Experimental CGI studies and real-time animation research
 - [About](https://luciddream.co.in/about/): Studio capabilities, multidisciplinary practice, FAQ, and team philosophy
