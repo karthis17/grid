@@ -79,7 +79,16 @@ export default function ContactPageContent({
       <section aria-labelledby="contact-title" className="bg-[#17170f] px-5 pt-28 pb-8 text-white sm:px-8 sm:pt-32 md:px-10 lg:px-16">
         <h1 id="contact-title" className="flex items-baseline gap-4 text-[calc(clamp(2.5rem,7vw,7rem)*var(--heading-scale,1))] leading-none font-bold tracking-tight">
           {t.nav.contact}
-          <span aria-hidden="true" className="shrink-0 text-[0.65em] text-[#d8ff3e]">↘</span>
+          <svg
+            aria-hidden="true"
+            className="size-[0.55em] shrink-0 self-center text-[#d8ff3e]"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="3"
+          >
+            <path d="M4 4 20 20M20 8v12H8" />
+          </svg>
         </h1>
       </section>
 
