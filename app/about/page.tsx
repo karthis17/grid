@@ -562,7 +562,7 @@ export default function AboutPage() {
             </h2>
 
             <Link
-              href="mailto:info@luciddream.co.in"
+              href="/contact"
               className="group flex h-28 w-28 shrink-0 items-center justify-center rounded-full bg-black text-sm text-white transition-transform duration-500 hover:scale-110 md:h-36 md:w-36"
             >
               <span className="flex items-center gap-2">

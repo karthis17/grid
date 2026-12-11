@@ -22,7 +22,7 @@ function Sidebar({
     { name: t.nav.home, href: "/" },
     { name: t.nav.work, href: "/work" },
     { name: t.nav.about, href: "/about" },
-    { name: t.nav.contact, href: "/about/#contact" },
+    { name: t.nav.contact, href: "/contact" },
   ];
 
   const mounted = useSyncExternalStore(

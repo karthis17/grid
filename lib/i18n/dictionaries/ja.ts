@@ -12,6 +12,18 @@ export const ja: Dictionary = {
     closeMenu: "閉じる",
     language: "言語",
   },
+  contact: {
+    countryCode: "国番号",
+    send: "問い合わせを送信",
+    sending: "送信中…",
+    saved: "お問い合わせを受け付けました。ありがとうございます。",
+    error: "受付を確認できませんでした。再試行するか、こちらまでメールでご連絡ください。",
+    intro: "プロジェクトを計画中ですか？静止画、映像、リアルタイム体験でその構想を形にするために、まずはプロジェクトについてお聞かせください。",
+    name: "お名前",
+    email: "メールアドレス",
+    phone: "電話番号（任意）",
+    message: "プロジェクトについてお聞かせください",
+  },
   banner: {
     scroll: "スクロール",
     loadingFrames: "フレームを読み込み中…",

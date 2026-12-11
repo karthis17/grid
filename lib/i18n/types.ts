@@ -57,6 +57,18 @@ export interface Dictionary {
     ctaHeading2: string;
     ctaButton: string;
   };
+  contact: {
+    countryCode: string;
+    intro: string;
+    name: string;
+    email: string;
+    phone: string;
+    message: string;
+    send: string;
+    sending: string;
+    saved: string;
+    error: string;
+  };
   footer: {
     copyright: string;
     allRightsReserved: string;

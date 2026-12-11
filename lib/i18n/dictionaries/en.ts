@@ -12,6 +12,18 @@ export const en: Dictionary = {
     closeMenu: "Close menu",
     language: "Language",
   },
+  contact: {
+    countryCode: "Country calling code",
+    send: "Send enquiry",
+    sending: "Sending…",
+    saved: "Thanks. We’ve received your enquiry.",
+    error: "We couldn’t confirm your enquiry. Try again or email us at",
+    intro: "Planning a project? Tell us what you’re working on and how we can help bring it to life through stills, films, or real-time experiences.",
+    name: "Your name",
+    email: "Your email",
+    phone: "Phone number (optional)",
+    message: "Tell us about your project",
+  },
   banner: {
     scroll: "Scroll",
     loadingFrames: "Loading frames…",

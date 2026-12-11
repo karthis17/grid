@@ -29,6 +29,16 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
+## Contact form and Google Sheets
+
+1. Open the private destination spreadsheet and choose **Extensions → Apps Script**. Copy in `scripts/contact-leads.gs`.
+2. Under **Project Settings → Script properties**, set `CONTACT_SPREADSHEET_ID` to the ID between `/d/` and the next slash in the spreadsheet URL.
+3. Deploy as a **Web app**, executing as the deploying account with **Anyone** access, and authorize Sheets and Mail. Keep the spreadsheet private. The script creates a **Website Leads** tab and emails `info@luciddream.co.in`.
+4. The contact page defaults to the configured Lucid Dream deployment. To replace it, set `NEXT_PUBLIC_CONTACT_SCRIPT_URL` to the new URL ending in `/exec` in the website's build environment, then rebuild and deploy.
+5. Submit a test from the deployed contact page. Check the confirmation, the new row, the **Alert** column, and the arrival of the email.
+
+After changing the Apps Script code, use **Deploy → Manage deployments → Edit → New version** to update the existing `/exec` URL. In **Script properties**, the property name is `CONTACT_SPREADSHEET_ID` and its value is the actual spreadsheet ID.
+
 ## Deploy on Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
